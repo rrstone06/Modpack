@@ -1,0 +1,13 @@
+name = "Roommates 1.7.10"
+author = "Brant"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "59ff09804edeccbd0092a783c7c3c34f90be4bc4c43b0b6e495fecdc8c6d40d7"
+
+[versions]
+forge = "10.13.4.1614"
+minecraft = "1.7.10"
