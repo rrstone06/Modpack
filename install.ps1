@@ -7,7 +7,7 @@
 
 # ---------- EDIT THESE (Brant) ----------
 $PackUrl    = 'https://raw.githubusercontent.com/rrstone06/Modpack/main/pack.toml'
-$ServerIP   = '192.168.1.XX'
+$ServerIP   = '192.168.1.130'
 $ServerName = 'Roommates Server'
 # ----------------------------------------
 
