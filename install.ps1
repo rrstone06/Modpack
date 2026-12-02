@@ -107,4 +107,4 @@ Next:
   3. Select '$InstName' and hit Launch. A packwiz window downloads the mods on the first run.
   4. Multiplayer: '$ServerName' is already in the list.
 "@ -ForegroundColor Green
-Start-Process $PrismExe
+Start-Process explorer.exe -ArgumentList ("`"" + $PrismExe + "`"")   # detached, so Prism logs stay out of this window
