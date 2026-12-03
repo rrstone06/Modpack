@@ -1,0 +1,13 @@
+name = "Roommates Create 1.21.1"
+author = "Brant"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "cf36051fb02e14fec794ed27e65e87cda59fe1920c15c26bbe765bff2b078d47"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
